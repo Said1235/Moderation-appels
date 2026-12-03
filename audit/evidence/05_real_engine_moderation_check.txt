@@ -1,0 +1,25 @@
+[PASS] deploy with ZERO args + #get-schema on the real executor  methods=16
+[PASS] constructor made the deployer the owner (real message context)  {'appeal_window_seconds': 604800, 'current_policy_hash': '', 'current_policy_version': 0, 
+[PASS] non-owner publish_policy reverts NOT_OWNER  [EXPECTED] NOT_OWNER
+[PASS] record before policy/moderator reverts  [EXPECTED] NOT_MODERATOR
+[PASS] publish_policy -> version 1 (real sha256 in WASM)  1
+[PASS] record_moderation_action returns exact case id 1  1 1.42s
+[PASS] non-subject appeal reverts NOT_SUBJECT  
+[PASS] subject appeal accepted  None
+[PASS] close while appeal pending reverts  
+[PASS] permissionless resolve as LEADER commits ACTION_UPHELD  ACTION_UPHELD 6.57s
+[PASS] findings + result commitment stored  [{'evidence_refs': [], 'finding': 'VIOLATION_NOT_ESTABLISHED', 'reason_code': 'NO_POLICY_MATCH', 'ru
+[PASS] validator with identical independent findings AGREES  disagreed=None
+[PASS] validator: same findings, fenced JSON -> AGREES  
+[PASS] validator: different per-rule findings (REVERSED) DISAGREES  
+[PASS] validator: same overall UPHELD but different findings DISAGREES  
+[PASS] validator: unusable output while leader succeeded DISAGREES  
+[PASS] validator: overall-verdict-only output DISAGREES  
+[PASS] unusable model output (garbage) -> tx fails, case stays APPEAL_SUBMITTED  [LLM_ERROR] LLM_UNUSABLE
+[PASS] unusable model output (verdict) -> tx fails, case stays APPEAL_SUBMITTED  [LLM_ERROR] LLM_UNUSABLE
+[PASS] tampered content -> ACTION_COMMITMENT_MISMATCH before the LLM  [EXPECTED] ACTION_COMMITMENT_MISMATCH
+[PASS] second resolution of a terminal case reverts INVALID_STATE  
+[PASS] hostile multibyte/injection content resolves on the real runtime (decided by the model, not the text)  RETURN ACTION_REVERSED None
+[PASS] worst-case record/appeal accepted on the real runtime  record 1.28s appeal 1.33s
+[PASS] worst-case resolve (5 rules, max evidence, all-quote text) commits ACTION_REVERSED  2.57s None
+24/24 checks behaved as expected on the real engine

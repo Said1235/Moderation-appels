@@ -1,0 +1,12 @@
+date: 2026-12-02T15:18:15Z
+python: Python 3.12.3
+cloudpickle        3.1.3
+genlayer-py        0.19.0
+genlayer-test      0.30.0
+genvm-linter       0.11.1rc2
+pycryptodome       3.24.1
+pytest             9.2.0
+node: v22.23.5
+genlayer CLI: /bin/sh: 3: genlayer: not found
+contract sha256: d1665545a767d61748e0b45cba5c3de164be11b14265ea87c181c44e2b7286cc  contracts/moderation_appeals.py
+executor: v0.6.0-rc14 (GENVM_VERSION)

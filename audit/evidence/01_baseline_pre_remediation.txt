@@ -1,0 +1,15 @@
+FAILED tests/security/test_audit_findings.py::test_F02_post_consensus_state_recheck_prevents_overwriting_an_accepted_verdict
+FAILED tests/security/test_audit_findings.py::test_F03_owner_cannot_shrink_the_appeal_window_to_a_practically_unusable_value
+FAILED tests/security/test_commitment_integrity.py::test_commitments_are_bound_to_this_contract_instance
+3 failed, 559 passed in 69.77s (0:01:09)
+E       AssertionError: AUDIT: a stale consensus result overwrote an accepted verdict
+E       assert ('ACTION_REVERSED' == 'ACTION_UPHELD'
+E         
+E         - ACTION_UPHELD
+E         + ACTION_REVERSED)
+E           AssertionError: Expected revert with message: BAD_APPEAL_WINDOW, but call succeeded
+E       AssertionError: AUDIT: commitments are identical across contract instances
+E       assert 'cea6ef44cd2c1f700b8e01f4be0d6bbab6f07c3ca54a51567b84a955dd1d61aa' != 'cea6ef44cd2c1f700b8e01f4be0d6bbab6f07c3ca54a51567b84a955dd1d61aa'
+FAILED tests/security/test_audit_findings.py::test_F02_post_consensus_state_recheck_prevents_overwriting_an_accepted_verdict
+FAILED tests/security/test_audit_findings.py::test_F03_owner_cannot_shrink_the_appeal_window_to_a_practically_unusable_value
+FAILED tests/security/test_commitment_integrity.py::test_commitments_are_bound_to_this_contract_instance
